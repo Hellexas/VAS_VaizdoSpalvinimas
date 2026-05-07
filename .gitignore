@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Modeliai ir dideli failai
+*.caffemodel
+*.npy
+*.prototxt
+
+# Aplinkos
+.venv/
+venv/
+env/
